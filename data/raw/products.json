@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Laptop",
+    "price": 999,
+    "category": "Electronics",
+    "in_stock": true
+  },
+  {
+    "name": "Headphones",
+    "price": 149,
+    "category": "Electronics",
+    "in_stock": true
+  },
+  {
+    "name": "Desk Chair",
+    "price": 299,
+    "category": "Furniture",
+    "in_stock": false
+  },
+  {
+    "name": "Python Book",
+    "price": 45,
+    "category": "Books",
+    "in_stock": true
+  },
+  {
+    "name": "Monitor",
+    "price": 399,
+    "category": "Electronics",
+    "in_stock": true
+  }
+]
